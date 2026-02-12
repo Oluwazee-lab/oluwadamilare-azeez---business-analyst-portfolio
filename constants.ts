@@ -6,7 +6,7 @@ export const PERSONAL_INFO = {
   role: "Business Analyst",
   location: "United Kingdom",
   phone: "07920462704",
-  email: "contact@oluwadamilare.com", // Placeholder based on instructions to create portfolio
+  email: "damtem2@gmail.com",
   summary: "Certified Business Analyst Professional with 5+ years of experience, recognized for being results-driven and detail-oriented. Specialized in digital transformation, process improvement, and data migration projects across manufacturing, finance, supply chain, and operations. Proven track record in delivering business-aligned digital solutions that generate measurable ROI."
 };
 
